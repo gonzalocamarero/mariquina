@@ -687,7 +687,52 @@ const TRANSLATIONS = {
 
 const REVIEWS_DATA = [
   {
-    name: "Carlos M.",
+    name: "Juan Carlos Cortés",
+    initials: "JC",
+    date: {
+      es: "Local Guide · Reseña de Google",
+      pt: "Local Guide · Avaliação do Google",
+      en: "Local Guide · Google Review"
+    },
+    stars: 5,
+    text: {
+      es: "Hacía tiempo que no veníamos por Badajoz y venimos por recomendación familiar. El bacalao a la dorada y la pluma ibérica espectaculares. Buenas cantidades en las raciones y personal súper atento. Ya tenemos fichado otro sitio para cuando vengamos por la zona.",
+      pt: "Há muito tempo que não vínhamos a Badajoz e viemos por recomendação familiar. O bacalhau dourado e a pluma ibérica são espetaculares. Boas quantidades nas doses e equipa super atenciosa. Já temos outro sítio garantido quando viermos à zona.",
+      en: "It had been a while since we visited Badajoz and we came on a family recommendation. The Bacalao Dorado and the Iberian pork pluma were spectacular. Generous portions and super attentive staff. We definitely have a new go-to spot whenever we're in the area."
+    }
+  },
+  {
+    name: "Marisa Suarez",
+    initials: "MS",
+    date: {
+      es: "Reseña de Google",
+      pt: "Avaliação do Google",
+      en: "Google Review"
+    },
+    stars: 5,
+    text: {
+      es: "Un lugar estupendo: buena comida, trato agradable, mucho espacio dentro y fuera y rapidez (no esperas para comer). Y con sol, que aquí hay mucho, fuera a la terraza.",
+      pt: "Um lugar fantástico: boa comida, atendimento agradável, muito espaço no interior e no exterior e rapidez (não se espera para comer). E com sol, que aqui há muito, cá fora na esplanada.",
+      en: "A wonderful place: great food, friendly service, plenty of space inside and outside, and fast service (no waiting to eat). And when it's sunny—which it often is here—out on the terrace."
+    }
+  },
+  {
+    name: "Amor Aguilera",
+    initials: "AA",
+    date: {
+      es: "Reseña de Google",
+      pt: "Avaliação do Google",
+      en: "Google Review"
+    },
+    stars: 5,
+    text: {
+      es: "Ir al Restaurante las Marikinas es como ir a casa. Desde hace años llevo visitando este restaurante y puedo decir que nunca decepciona. La cocina buenísima, el trato de los camareros buenísimo (Carlos es un encanto) y Raquel siempre está pendiente de que no falte nada. Es una apuesta segura con una terraza y un trato de diez.",
+      pt: "Ir ao Restaurante las Marikinas é como ir a casa. Há anos que visito este restaurante e posso dizer que nunca desilude. A cozinha é excelente, o atendimento dos empregados é ótimo (o Carlos é um encanto) e a Raquel está sempre atenta para que não falte nada. É uma aposta segura com esplanada e atendimento nota dez.",
+      en: "Going to Restaurante las Marikinas feels like going home. I've been visiting for years and it never disappoints. Amazing kitchen, wonderful service from the staff (Carlos is lovely), and Raquel always makes sure nothing is missing. A sure bet with a terrace and 10/10 service."
+    }
+  },
+  {
+    name: "Cristian Marin",
     initials: "CM",
     date: {
       es: "Reseña de Google",
@@ -696,39 +741,9 @@ const REVIEWS_DATA = [
     },
     stars: 5,
     text: {
-      es: "Un acierto total en la Avenida de Elvas. Comida tradicional con muchísimo sabor, raciones cuidadas y un trato cercano e impecable. Repetiremos seguro.",
-      pt: "Uma excelente escolha na Avenida de Elvas. Comida tradicional cheia de sabor, doses bem servidas e um atendimento próximo e impecável. Voltaremos de certeza.",
-      en: "A total gem on Avenida de Elvas. Traditional dishes full of flavor, generous portions and warm, impeccable service. We will definitely come back."
-    }
-  },
-  {
-    name: "Elena G.",
-    initials: "EG",
-    date: {
-      es: "Reseña de Google",
-      pt: "Avaliação do Google",
-      en: "Google Review"
-    },
-    stars: 5,
-    text: {
-      es: "Terraza y local muy agradables. Se nota la calidad del producto en cada plato y el servicio es rápido y muy atento. Muy recomendable en Badajoz.",
-      pt: "Esplanada e sala muito agradáveis. Nota-se a qualidade dos produtos em cada prato e o serviço é rápido e muito atencioso. Muito recomendável em Badajoz.",
-      en: "Very pleasant terrace and dining room. You can taste the quality of the ingredients in every dish, and service is fast and attentive. Highly recommended in Badajoz."
-    }
-  },
-  {
-    name: "Javier R.",
-    initials: "JR",
-    date: {
-      es: "Reseña de Google",
-      pt: "Avaliação do Google",
-      en: "Google Review"
-    },
-    stars: 5,
-    text: {
-      es: "Cocina de toda la vida bien hecha. Fácil para aparcar por la zona de Avenida de Elvas y un ambiente estupendo tanto para comer al mediodía como para cenar.",
-      pt: "Cozinha tradicional muito bem confecionada. Estacionamento fácil na zona da Avenida de Elvas e ótimo ambiente tanto para almoçar como para jantar.",
-      en: "Authentic traditional cooking done right. Easy parking around Avenida de Elvas and a great atmosphere both for lunch and dinner."
+      es: "Exquisito cachopo y abundante, atención muy buena, repetiré.",
+      pt: "Cachopo requintado e bem servido, atendimento muito bom, voltarei.",
+      en: "Exquisite and generous cachopo, very good service, I will definitely come back."
     }
   }
 ];
