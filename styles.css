@@ -1574,6 +1574,53 @@ a {
   transform: translateY(-2px);
 }
 
+/* Barra inferior fija de acción rápida para móvil */
+.mobile-action-bar {
+  display: none;
+}
+
+.mobile-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.5rem 0.45rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.mobile-action-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.mobile-action-btn:active {
+  transform: scale(0.97);
+}
+
+.mobile-action-call {
+  background-color: var(--olive-primary);
+  color: #FFFFFF;
+}
+
+.mobile-action-whatsapp {
+  background-color: var(--whatsapp-green);
+  color: #FFFFFF;
+}
+
+.mobile-action-maps {
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
 /* Toast de copiado */
 .toast {
   position: fixed;
@@ -1682,7 +1729,12 @@ a {
   }
 
   .header-actions {
-    gap: 0.45rem;
+    gap: 0.4rem;
+  }
+
+  .lang-btn {
+    padding: 0.28rem 0.46rem;
+    font-size: 0.74rem;
   }
 
   .main-nav {
@@ -1708,12 +1760,32 @@ a {
     flex-wrap: wrap;
   }
 
-  .floating-whatsapp-label {
+  .floating-whatsapp {
     display: none;
   }
 
-  .floating-whatsapp {
-    padding: 0.9rem;
+  .mobile-action-bar {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr 1fr;
+    gap: 0.45rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 95;
+    background-color: rgba(252, 251, 249, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-light);
+    padding: 0.55rem 0.65rem calc(0.55rem + env(safe-area-inset-bottom));
+    box-shadow: 0 -6px 20px rgba(34, 41, 29, 0.08);
+  }
+
+  .site-footer {
+    padding-bottom: 5.5rem;
+  }
+
+  .toast {
+    bottom: 5.25rem;
   }
 }
 
@@ -1721,6 +1793,7 @@ a {
 @media print {
   .site-header,
   .floating-whatsapp,
+  .mobile-action-bar,
   .toast,
   .menu-filters,
   .location-buttons,

@@ -13,6 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="MariquinA Restauración" />
   <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="pt_PT" />
   <meta property="og:locale:alternate" content="en_GB" />
   <meta property="og:title" content="MariquinA Restauración | Restaurante Tradicional en Badajoz" />
   <meta property="og:description" content="Restaurante de cocina tradicional en Badajoz (Avda. de Elvas 6, Local 22). Ibéricos de bellota Maldonado, carnes a la plancha, pescados frescos, arroces por encargo, menús para grupos y empresas (45€ y 50€) y amplia terraza." />
@@ -70,7 +71,7 @@
         "url": "https://www.mariquinarestauracion.es/",
         "name": "MariquinA Restauración",
         "description": "Web oficial de Restaurante MariquinA en Badajoz (Avenida de Elvas 6, Local 22).",
-        "inLanguage": ["es-ES", "en-GB"],
+        "inLanguage": ["es-ES", "pt-PT", "en-GB"],
         "publisher": {
           "@id": "https://www.mariquinarestauracion.es/#restaurant"
         }
@@ -81,7 +82,7 @@
         "url": "https://www.mariquinarestauracion.es/",
         "name": "MariquinA Restauración | Restaurante Tradicional en Badajoz",
         "description": "MariquinA Restauración en Badajoz (Avda. de Elvas 6, Local 22): ibéricos Maldonado, carnes, pescados, arroces por encargo, menú diario y menús de empresa.",
-        "inLanguage": ["es-ES", "en-GB"],
+        "inLanguage": ["es-ES", "pt-PT", "en-GB"],
         "dateModified": "2026-12-22",
         "isPartOf": {
           "@id": "https://www.mariquinarestauracion.es/#website"
@@ -324,14 +325,14 @@
             "telephone": "+34-924-27-60-84",
             "contactType": "reservations",
             "areaServed": "ES",
-            "availableLanguage": ["Spanish", "English"]
+            "availableLanguage": ["Spanish", "Portuguese", "English"]
           },
           {
             "@type": "ContactPoint",
             "telephone": "+34-667-60-73-06",
             "contactType": "customer service",
             "url": "https://wa.me/34667607306",
-            "availableLanguage": ["Spanish", "English"]
+            "availableLanguage": ["Spanish", "Portuguese", "English"]
           }
         ],
         "openingHoursSpecification": [
@@ -347,7 +348,7 @@
           "target": {
             "@type": "EntryPoint",
             "urlTemplate": "https://wa.me/34667607306?text=Hola%20MariquinA,%20me%20gustar%C3%ADa%20reservar%20una%20mesa",
-            "inLanguage": ["es", "en"],
+            "inLanguage": ["es", "pt", "en"],
             "actionPlatform": [
               "http://schema.org/DesktopWebPlatform",
               "http://schema.org/MobileWebPlatform"
@@ -489,9 +490,10 @@
       </nav>
 
       <div class="header-actions">
-        <!-- Selector de idioma ES / EN -->
-        <div class="lang-switcher" role="group" aria-label="Selector de idioma / Language selector">
+        <!-- Selector de idioma ES / PT / EN -->
+        <div class="lang-switcher" role="group" aria-label="Selector de idioma / Idioma / Language">
           <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
 
@@ -1529,7 +1531,7 @@
     </div>
   </footer>
 
-  <!-- Botón flotante de WhatsApp -->
+  <!-- Botón flotante de WhatsApp (escritorio) -->
   <a
     href="https://wa.me/34667607306?text=Hola%20MariquinA,%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20reservar%20una%20mesa"
     target="_blank"
@@ -1544,6 +1546,49 @@
     </svg>
     <span class="floating-whatsapp-label">WhatsApp</span>
   </a>
+
+  <!-- Barra inferior fija de acción rápida para móvil -->
+  <nav class="mobile-action-bar" aria-label="Acciones rápidas">
+    <a
+      href="tel:+34924276084"
+      class="mobile-action-btn mobile-action-call"
+      data-ga-event="click_telefono"
+      data-ga-location="barra_movil"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+      </svg>
+      <span data-i18n="mobile_bar_call">Llamar</span>
+    </a>
+
+    <a
+      href="https://wa.me/34667607306?text=Hola%20MariquinA,%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20reservar%20una%20mesa"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mobile-action-btn mobile-action-whatsapp"
+      data-ga-event="click_whatsapp"
+      data-ga-location="barra_movil"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.59-.36.79-.36.2 0 .4.003.57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.71.81 2 .95.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+      </svg>
+      <span data-i18n="mobile_bar_whatsapp">WhatsApp</span>
+    </a>
+
+    <a
+      href="https://maps.google.com/?cid=2226193743323190581"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mobile-action-btn mobile-action-maps"
+      data-ga-event="click_google_maps"
+      data-ga-location="barra_movil"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+      </svg>
+      <span data-i18n="mobile_bar_maps">Cómo llegar</span>
+    </a>
+  </nav>
 
   <!-- Notificación Toast para copiar teléfono/dirección -->
   <div class="toast" id="copyToast" role="status" aria-live="polite"></div>

@@ -1,9 +1,9 @@
 /**
  * MariquinA Restauración - Lógica ligera en JavaScript puro
  * Incluye:
- * 1. Selector de idioma Español (ES) / Inglés (EN).
+ * 1. Selector de idioma Español (ES) / Portugués (PT) / Inglés (EN).
  * 2. Filtro interactivo de la carta de platos.
- * 3. Tarjetas de reseñas destacadas en ambos idiomas.
+ * 3. Tarjetas de reseñas destacadas en los tres idiomas.
  * 4. Estado de apertura en tiempo real según horario de España (Europe/Madrid).
  * 5. Botones de copiado rápido y menú móvil.
  */
@@ -230,7 +230,234 @@ const TRANSLATIONS = {
     status_open_week: "Abierto ahora · Hoy de 11:30 a 0:00",
     status_closed_week: "Cerrado ahora · Abrimos de 11:30 a 0:00",
     status_closed_sun: "Hoy domingo cerrado · Abrimos martes de 11:30 a 0:00",
-    status_closed_mon: "Hoy lunes cerrado · Abrimos martes de 11:30 a 0:00"
+    status_closed_mon: "Hoy lunes cerrado · Abrimos martes de 11:30 a 0:00",
+    mobile_bar_call: "Llamar",
+    mobile_bar_whatsapp: "WhatsApp",
+    mobile_bar_maps: "Cómo llegar"
+  },
+  pt: {
+    skip_to_content: "Saltar para o conteúdo principal",
+    brand_sub: "Restauração",
+    nav_menu: "Ementa",
+    nav_group_menus: "Menus de Grupo",
+    nav_contact: "Contacto e Horário",
+    nav_location: "Localização",
+    nav_faq: "Perguntas Frequentes",
+    nav_reviews: "Avaliações",
+    btn_book_table_short: "Reservar",
+    hero_title_prefix: "O sabor da tradição no",
+    hero_desc:
+      "Cozinha tradicional com produtos de primeira qualidade em Badajoz: enchidos e presunto ibérico de bolota Maldonado, carnes selecionadas, peixes frescos e arrozes por encomenda. Situado na Avenida de Elvas, junto ao Hospital Universitário e ao campus da UEx, com esplanada e estacionamento fácil.",
+    hero_cta_whatsapp: "Reservar mesa por WhatsApp",
+    hero_cta_menu: "Ver Ementa e Pratos",
+    hero_quick_addr: "Avda. De Elvas 6, Local 22 (Junto à UEx e Hospital) · 06006 Badajoz",
+    hero_quick_hours: "Ter – Sáb: 11:30 às 0:00 · Dom e Seg encerrado",
+    hero_floating_title: "Cozinha de Raiz e Tradição",
+
+    // Ementa e Especialidades
+    menu_eyebrow: "A Nossa Cozinha",
+    menu_title: "Ementa e Especialidades",
+    menu_subtitle:
+      "Produtos selecionados, ibéricos de bolota Maldonado, peixes frescos, carnes grelhadas e arrozes preparados no momento em Badajoz.",
+    filter_all: "Todos os Pratos",
+    filter_ibericos: "Ibéricos Maldonado",
+    filter_carnes: "Carnes",
+    filter_pescados: "Peixes e Mariscos",
+    filter_entrantes: "Ovos Mexidos e Entradas",
+    filter_huerta: "Da Horta",
+    filter_arroces: "Arrozes",
+    cat_ibericos: "Ibéricos de Bolota",
+    cat_carnes: "Carnes Selecionadas",
+    cat_pescados: "Peixes e Mariscos",
+    cat_revueltos: "Ovos Mexidos e Entradas",
+    cat_huerta: "Da Horta",
+    cat_arroces: "Arrozes no Momento",
+    subcat_plancha: "Na Chapa e em Molho",
+    subcat_fritura: "Fritura à Andaluza",
+    tag_specialty: "Especialidade",
+    tag_recommended: "Recomendado",
+    tag_traditional: "Tradição",
+    tag_fresh: "Produto Fresco",
+    tag_popular: "Imprescindíveis",
+    tag_star: "Prato Estrela",
+    tag_healthy: "Frescura",
+    tag_preorder: "Por Encomenda (Mín. 2 pess.)",
+    tag_grill: "Grelha / Chapa",
+
+    // Pratos
+    dish_jamon: "Presunto Ibérico de Bolota (Maldonado)",
+    dish_lomo: "Lombo Ibérico de Bolota (Maldonado)",
+    dish_surtido: "Tábua de Enchidos Ibéricos de Bolota (Maldonado)",
+    dish_queso: "Queijo de Ovelha Curado",
+    dish_solomillo: "Lombinho de porco ibérico na chapa",
+    dish_pluma: "Pluma de porco ibérico na chapa",
+    dish_entrecot: "Entrecôte de vitela na chapa",
+    dish_cachopo: "Cachopo de vitela",
+    dish_carrilleras: "Bochechas de porco ibérico em molho",
+    dish_torreznos: "Torresmos crocantes de Soria",
+    dish_pollo: "Bife de frango (grelhado ou panado)",
+    dish_bacalao_arriero: "Bacalhau à arriero (alho e pimentão)",
+    dish_atun: "Atum na chapa",
+    dish_lubina: "Robalo na chapa",
+    dish_sepia: "Choco e lulinhas na chapa",
+    dish_gambones: "Gamba tigre na chapa / à guilho",
+    dish_almejas: "Amêijoas à marinheira",
+    dish_pulpo: "Polvo à galega",
+    dish_fritura: "Fritura variada de peixe",
+    dish_calamares_fritos: "Lulas, lulinhas e biqueirões fritos",
+    dish_bacalao_dorado: "Bacalhau Dourado",
+    dish_revuelto_trigueros: "Ovos mexidos com espargos verdes, presunto ibérico e gambas",
+    dish_revuelto_espinacas: "Ovos mexidos com espinafres, amêijoas e gambas com queijo",
+    dish_bolsitas: "Trouxinhas estaladiças de queijo e gambas",
+    dish_croquetas: "Sortido de croquetes caseiros",
+    dish_champinones: "Cogumelos naturais na chapa com queijo cremoso e presunto",
+    dish_tartar: "Tártaro de atum",
+    dish_gambas_blancas: "Gambas brancas cozidas",
+    dish_cuchara: "Gaspacho, Salmorejo com presunto ou Sopa caseira",
+    dish_ensalada_pimientos: "Salada de pimentos assados com bacalhau",
+    dish_ensalada_cogollos: "Alface baby na chapa com queijo azul e cebola crocante",
+    dish_ensalada_mixta: "Salada mista tradicional",
+    dish_arroz_marisco: "Arroz de marisco caldoso / malandrinho",
+    dish_arroz_negro: "Arroz negro com choco e alioli",
+    dish_paella_marisco: "Paella tradicional de marisco",
+    rice_note: "Cozinhado no momento. Recomendamos reservar o seu arroz com antecedência por WhatsApp ou telefone.",
+    btn_order_rice: "Encomendar arroz por WhatsApp",
+
+    // Menu Diário
+    menu_daily_tag: "Terça a Sexta (Almoço)",
+    menu_daily_title: "Menu Diário Caseiro",
+    menu_daily_desc:
+      "De terça a sexta-feira ao almoço (exceto feriados) dispomos do nosso menu do dia com variedade de primeiros e segundos pratos tradicionais, pão, bebida e sobremesa. Cozinha de mercado feita na hora.",
+    btn_ask_menu: "Consultar menu de hoje",
+
+    // Menus para Grupos e Empresas
+    group_menus_eyebrow: "Celebrações e Empresas",
+    group_menus_title: "Menus para Grupos e Almoços/Jantares de Empresa",
+    group_menus_subtitle:
+      "Propostas gastronómicas pensadas para partilhar em celebrações, jantares de empresa e reuniões de família em Badajoz. Com entradas ao centro, prato principal à escolha, sobremesas caseiras e bebidas incluídas.",
+    group_m1_badge: "Seleção Bolota Maldonado",
+    group_m1_name: "Menu Empresa 45€",
+    group_m2_badge: "Seleção Especial Gourmet",
+    group_m2_name: "Menu Empresa 50€",
+    group_price_45: "45€",
+    group_price_50: "50€",
+    group_price_detail: "/ pessoa (IVA incluído)",
+    group_coffee_not_included: "Café não incluído",
+    group_starters_title: "Entradas ao centro (para partilhar)",
+    group_main_title: "Prato principal (à escolha)",
+    group_or: "ou",
+    group_dessert_title: "Sobremesa da casa (ao centro)",
+    group_dessert_item: "Sortido de sobremesas caseiras MariquinA",
+    group_drinks_title: "Bebidas incluídas durante o serviço:",
+    group_drinks_desc:
+      "Água mineral, cerveja, refrigerantes, vinho branco (Verdejo), vinho tinto (Viña Puebla) e taça de cava.",
+    group_booking_notice: "Grupos a combinar · Reserva prévia necessária",
+    group_btn_book_45: "Reservar Menu 45€ por WhatsApp",
+    group_btn_book_50: "Reservar Menu 50€ por WhatsApp",
+    group_m1_dish1: "Tábua de ibéricos de bolota (Maldonado)",
+    group_m1_dish2: "Camarão cozido",
+    group_m1_dish3: "Bacalhau dourado",
+    group_m1_main1: "Lombinho de porco ibérico na chapa",
+    group_m1_main2: "Pescada de anzol à sevilhana",
+    group_m2_dish1: "Camarão cozido",
+    group_m2_dish2: "Tártaro de atum",
+    group_m2_dish3: "Trouxinhas recheadas estaladiças",
+    group_m2_main1: "Pluma de porco ibérico na chapa",
+    group_m2_main2: "Bacalhau à arriero",
+    group_custom_title: "É um grupo especial ou precisa de adaptar a ementa?",
+    group_custom_desc:
+      "Os nossos menus são pensados para grupos e empresas com número de pessoas a combinar. Além disso, adaptamos pratos para convidados com intolerâncias, alergias ou dietas específicas mediante aviso prévio na reserva. Fale connosco sem compromisso!",
+    btn_inquire_groups: "Consultar reservas de grupo",
+    btn_call_groups: "Ligar para +34 924 27 60 84",
+
+    // Contacto e Horário
+    contact_eyebrow: "Atendimento Próximo",
+    contact_title: "Contacto e Horário",
+    contact_subtitle:
+      "Ligue-nos ou envie mensagem direta por WhatsApp para qualquer dúvida ou reserva.",
+    whatsapp_label: "WhatsApp Direto",
+    whatsapp_note: "Resposta rápida por mensagem de WhatsApp.",
+    whatsapp_btn: "Abrir chat no WhatsApp",
+    phone_label: "Telefone do Restaurante",
+    phone_note: "Atendimento telefónico durante o nosso horário de funcionamento.",
+    phone_btn: "Ligar agora",
+    copy_phone_btn: "Copiar telefone",
+    vcard_title: "Cartão de Contacto Digital (vCard)",
+    vcard_desc: "Guarde os nossos telefones, localização e ligações diretamente nos seus contactos com um toque.",
+    btn_save_contact: "Guardar nos Contactos",
+    schedule_label: "Horário Semanal",
+    schedule_title: "O Nosso Horário de Funcionamento",
+    day_tue: "Terça-feira",
+    day_wed: "Quarta-feira",
+    day_thu: "Quinta-feira",
+    day_fri: "Sexta-feira",
+    day_sat: "Sábado",
+    day_sun: "Domingo",
+    day_mon: "Segunda-feira",
+    sunday_hours: "Encerrado para descanso",
+    monday_hours: "Encerrado para descanso",
+    schedule_footer:
+      "De terça a sábado em horário contínuo das 11:30 às 0:00 (hora de Espanha). Encerrado ao domingo e segunda.",
+    schedule_holiday_prefix:
+      "O horário pode variar em dias feriados. Confirme sempre o horário atualizado no nosso",
+    schedule_holiday_link: "perfil do Google",
+
+    // Localização
+    loc_eyebrow: "Onde Estamos",
+    loc_title: "A Nossa Localização em Badajoz",
+    loc_subtitle:
+      "Esperamos por si na Avenida de Elvas 6, Local 22 (Badajoz), a poucos minutos da fronteira de Elvas, numa zona ampla com estacionamento gratuito fácil junto à UEx e ao Hospital Universitário.",
+    loc_label: "Morada Postal",
+    loc_landmark: "(Junto à Universidade e ao Hospital Universitário)",
+    loc_country: "Espanha",
+    loc_directions_btn: "Como chegar no Google Maps",
+    loc_gps_btn: "Iniciar navegação GPS",
+    loc_copy_btn: "Copiar morada",
+    loc_review_invite_title: "Já esteve connosco?",
+    loc_review_invite_desc: "A sua avaliação no Google ajuda-nos imenso a continuar a melhorar e a dar a conhecer o MariquinA.",
+    loc_review_btn: "Deixar avaliação no Google",
+
+    // FAQ
+    faq_eyebrow: "Esclarecemos as suas dúvidas",
+    faq_title: "Perguntas Frequentes",
+    faq_subtitle: "Informações úteis sobre reservas, esplanada, estacionamento e a nossa cozinha em Badajoz.",
+    faq_q1: "É necessário reservar mesa no Restaurante MariquinA?",
+    faq_a1: "É aconselhável reservar com antecedência, especialmente aos fins de semana, para grupos ou para os nossos arrozes por encomenda. Pode reservar rapidamente por WhatsApp (+34 667 60 73 06) ou telefone (+34 924 27 60 84).",
+    faq_q2: "O restaurante dispõe de esplanada na Avenida de Elvas?",
+    faq_a2: "Sim, contamos com uma ampla esplanada exterior acondicionada, ideal para desfrutar do clima de Badajoz tanto ao almoço como ao jantar.",
+    faq_q3: "Como funciona o serviço de arrozes e paellas por encomenda?",
+    faq_a3: "Preparamos arroz de marisco (caldoso ou malandrinho), arroz negro com choco e paella de marisco com produto fresco e feitos no momento. São preparados apenas por encomenda para um mínimo de 2 pessoas.",
+    faq_q4: "Têm menu do dia durante a semana?",
+    faq_a4: "Sim, de terça a sexta-feira ao almoço (exceto feriados) servimos o nosso menu diário caseiro com primeiros e segundos pratos à escolha, pão, bebida e sobremesa.",
+    faq_q5: "É fácil estacionar perto do MariquinA em Badajoz?",
+    faq_a5: "Sim, a zona da Avenida de Elvas 6 conta com amplas avenidas e estacionamento público gratuito muito cómodo nas imediações do restaurante.",
+    faq_q6: "Onde fica exatamente o restaurante?",
+    faq_a6: "Estamos na Avenida De Elvas 6, Local 22 (06006 Badajoz), a poucos minutos do Hospital Universitário de Badajoz, do campus da Universidade da Extremadura (UEx) e da saída para Elvas.",
+    faq_q7: "O MariquinA dispõe de menus especiais para grupos ou empresas?",
+    faq_a7:
+      "Sim, dispomos de dois menus especiais para grupos e empresas em Badajoz (45€ e 50€ por pessoa, IVA incluído). Incluem entradas ao centro para partilhar (como ibéricos Maldonado, camarão cozido ou tártaro de atum), prato principal à escolha, sobremesas caseiras e bebidas incluídas (vinho branco Verdejo, tinto Viña Puebla, cerveja, refrigerantes e cava). Café não incluído; tamanho do grupo a combinar com reserva prévia.",
+    faq_q8: "Qual é o horário de funcionamento e o que acontece nos feriados?",
+    faq_a8:
+      "O nosso horário habitual é de terça a sábado das 11:30 às 0:00 (hora espanhola), encerrando ao domingo e segunda. O horário pode variar em dias feriados, pelo que recomendamos confirmar sempre no nosso perfil oficial do Google ou por WhatsApp.",
+
+    // Avaliações e Rodapé
+    rev_eyebrow: "Opiniões de Clientes",
+    rev_title_prefix: "O que dizem do",
+    rev_caption: "26 avaliações no Google Maps",
+    rev_google_btn: "Ver no Google",
+    rev_leave_btn: "Escrever avaliação",
+    footer_tagline: "Restaurante de cozinha tradicional em Badajoz.",
+    footer_addr_label: "Morada:",
+    footer_phone_label: "Telefone:",
+    copied_prefix: "Copiado",
+    today_suffix: ' " (Hoje)"',
+    status_open_week: "Aberto agora · Hoje das 11:30 às 0:00 (ES)",
+    status_closed_week: "Encerrado agora · Abrimos das 11:30 às 0:00 (ES)",
+    status_closed_sun: "Encerrado ao domingo · Abrimos terça das 11:30 às 0:00 (ES)",
+    status_closed_mon: "Encerrado à segunda · Abrimos terça das 11:30 às 0:00 (ES)",
+    mobile_bar_call: "Ligar",
+    mobile_bar_whatsapp: "WhatsApp",
+    mobile_bar_maps: "Como chegar"
   },
   en: {
     skip_to_content: "Skip to main content",
@@ -451,7 +678,10 @@ const TRANSLATIONS = {
     status_open_week: "Open now · Today from 11:30 to 0:00",
     status_closed_week: "Closed now · Open 11:30 to 0:00",
     status_closed_sun: "Closed on Sundays · Opens Tuesday 11:30 to 0:00",
-    status_closed_mon: "Closed on Mondays · Opens Tuesday 11:30 to 0:00"
+    status_closed_mon: "Closed on Mondays · Opens Tuesday 11:30 to 0:00",
+    mobile_bar_call: "Call",
+    mobile_bar_whatsapp: "WhatsApp",
+    mobile_bar_maps: "Directions"
   }
 };
 
@@ -461,11 +691,13 @@ const REVIEWS_DATA = [
     initials: "CM",
     date: {
       es: "Reseña de Google",
+      pt: "Avaliação do Google",
       en: "Google Review"
     },
     stars: 5,
     text: {
       es: "Un acierto total en la Avenida de Elvas. Comida tradicional con muchísimo sabor, raciones cuidadas y un trato cercano e impecable. Repetiremos seguro.",
+      pt: "Uma excelente escolha na Avenida de Elvas. Comida tradicional cheia de sabor, doses bem servidas e um atendimento próximo e impecável. Voltaremos de certeza.",
       en: "A total gem on Avenida de Elvas. Traditional dishes full of flavor, generous portions and warm, impeccable service. We will definitely come back."
     }
   },
@@ -474,11 +706,13 @@ const REVIEWS_DATA = [
     initials: "EG",
     date: {
       es: "Reseña de Google",
+      pt: "Avaliação do Google",
       en: "Google Review"
     },
     stars: 5,
     text: {
       es: "Terraza y local muy agradables. Se nota la calidad del producto en cada plato y el servicio es rápido y muy atento. Muy recomendable en Badajoz.",
+      pt: "Esplanada e sala muito agradáveis. Nota-se a qualidade dos produtos em cada prato e o serviço é rápido e muito atencioso. Muito recomendável em Badajoz.",
       en: "Very pleasant terrace and dining room. You can taste the quality of the ingredients in every dish, and service is fast and attentive. Highly recommended in Badajoz."
     }
   },
@@ -487,11 +721,13 @@ const REVIEWS_DATA = [
     initials: "JR",
     date: {
       es: "Reseña de Google",
+      pt: "Avaliação do Google",
       en: "Google Review"
     },
     stars: 5,
     text: {
       es: "Cocina de toda la vida bien hecha. Fácil para aparcar por la zona de Avenida de Elvas y un ambiente estupendo tanto para comer al mediodía como para cenar.",
+      pt: "Cozinha tradicional muito bem confecionada. Estacionamento fácil na zona da Avenida de Elvas e ótimo ambiente tanto para almoçar como para jantar.",
       en: "Authentic traditional cooking done right. Easy parking around Avenida de Elvas and a great atmosphere both for lunch and dinner."
     }
   }
