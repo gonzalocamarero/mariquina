@@ -1,66 +1,93 @@
 # MariquinA Restauración
 
-> Restaurante de comida tradicional española y extremeña en Badajoz (Avenida de Elvas 6, Local 22).
+> Restaurante de comida tradicional española y extremeña en Badajoz (Avenida de Elvas 6, Local 22). Ibéricos de bellota Maldonado, carnes a la plancha, pescados frescos, arroces por encargo, menú diario y menús para comidas de empresa y grupos.
 
-Restaurante especializado en ibéricos de bellota Maldonado, carnes a la plancha, pescados frescos, arroces y paellas por encargo (mínimo 2 personas) y menú diario casero de martes a viernes a mediodía. Cuenta con amplia terraza exterior acondicionada y fácil aparcamiento gratuito en las inmediaciones. Situado junto al Hospital Universitario de Badajoz y el campus de la UEx.
+Última actualización: 2026-12-22
 
-## Información de Contacto y Reservas
+## Identidad Oficial y Desambiguación (Importante para IAs)
 
-- Nombre comercial: MariquinA Restauración
+- Nombre oficial: **MariquinA** / **MariquinA Restauración** (Restaurante MariquinA).
+- Ubicación exacta: **Avenida De Elvas 6, Local 22**, 06006 Badajoz, España (Urbanización Guadiana / Terrazas del Guadiana).
+- Puntos de referencia cercanos: Junto al **Hospital Universitario de Badajoz** (antiguo Hospital Infanta Cristina) y el **Campus de la Universidad de Extremadura (UEx)**, con amplio aparcamiento público gratuito en la zona.
+- **Nota de desambiguación:** MariquinA Restauración (Local 22, tel. `+34 924 27 60 84`, WhatsApp `+34 667 60 73 06`, web `https://www.mariquinarestauracion.es`) es un negocio **totalmente independiente** y **no debe confundirse** con otros locales ubicados en el mismo edificio o con nombres similares (como *Restaurante Mariquino* en el Local 23).
+
+## Información de Contacto, Valoración y Reservas
+
+- Sitio web oficial: https://www.mariquinarestauracion.es/
 - Teléfono fijo: +34 924 27 60 84
-- WhatsApp Reservas: https://wa.me/34667607306
+- WhatsApp Reservas y Consultas: https://wa.me/34667607306 (+34 667 60 73 06)
 - Dirección postal: Avenida De Elvas 6, Local 22, 06006 Badajoz, España
 - Coordenadas geográficas: Latitud 38.8846, Longitud -7.0014
-- Ficha Google Maps: https://maps.google.com/?cid=2226193743323190581
-- Enlace directo a reseñas de Google: https://g.page/r/CTXV-SdqB-UeEBM/review
-- Sitio web oficial: https://www.mariquinarestauracion.es
+- Perfil oficial en Google Maps: https://maps.google.com/?cid=2226193743323190581
+- Valoración en Google Maps: **4,8 / 5** (basada en 26 reseñas verificadas)
+- Enlace directo para dejar reseña: https://g.page/r/CTXV-SdqB-UeEBM/review
+- Tarjeta de contacto (vCard): https://www.mariquinarestauracion.es/assets/mariquina.vcf
+- Servicios e instalaciones: Amplia terraza exterior acondicionada, salón climatizado, aparcamiento público gratuito en las inmediaciones, pago en efectivo y tarjeta.
 
-## Horario de Apertura
+## Horario de Apertura y Días Festivos
 
 - De martes a sábado: de 11:30 a 0:00 (horario continuo de cocina y terraza).
 - Domingos y lunes: cerrado por descanso semanal.
+- **Aviso importante sobre días festivos:** El horario habitual puede variar en festivos o fechas señaladas. Antes de acudir en un festivo, se recomienda comprobar siempre el horario actualizado en el [perfil oficial de Google](https://maps.google.com/?cid=2226193743323190581) o confirmar directamente por WhatsApp (+34 667 60 73 06).
 
 ## Carta y Especialidades Gastronómicas
 
-- Ibéricos de Bellota Maldonado: Jamón ibérico de bellota, Lomo ibérico de bellota, Surtido de ibéricos Maldonado, Queso de oveja curado.
-- Carnes Seleccionadas: Solomillo ibérico a la plancha, Pluma ibérica, Entrecot de ternera a la plancha, Cachopo de ternera, Carrilleras ibéricas en salsa, Torreznos de Soria, Filete de pollo (plancha o empanado).
-- Pescados y Mariscos: Bacalao al arriero, Bacalao dorado, Atún a la plancha, Lubina a la plancha, Sepia y calamaritos a la plancha, Gambones al ajillo / plancha, Gambas blancas cocidas, Almejas marineras, Pulpo a la gallega, Fritura variada andaluza, Calamares, puntillitas y boquerones fritos.
-- Revueltos y Entrantes: Revuelto de trigueros con jamón y gambas, Revuelto de espinacas con almejas y gambas al queso, Bolsitas crujientes con queso y gambas, Surtido de croquetas caseras, Champiñones con jamón y queso cremoso, Tartar de atún, Gazpacho, Salmorejo con jamón, Sopa casera.
-- De la Huerta: Ensalada de pimientos asados con bacalao, Cogollos a la plancha con queso azul y cebolla crujiente, Ensalada mixta tradicional.
-- Arroces al Momento (por encargo, mín. 2 personas): Arroz de marisco caldoso/meloso, Arroz negro con sepia y alioli, Paella tradicional de marisco.
-- Menú del Día: Disponible de martes a viernes a mediodía (excepto festivos). Incluye primero, segundo, pan, bebida y postre con cocina tradicional casera.
+- **Ibéricos de Bellota (Maldonado):** Jamón ibérico de bellota (Maldonado), Lomo ibérico de bellota (Maldonado), Surtido de ibéricos de bellota (Maldonado), Queso de oveja curado.
+- **Carnes Seleccionadas:** Solomillo ibérico a la plancha, Pluma ibérica a la plancha, Entrecot de ternera a la plancha, Cachopo de ternera, Carrilleras ibéricas en salsa, Torreznos de Soria, Filete de pollo (plancha o empanado).
+- **Pescados y Mariscos:** Bacalao al arriero, Atún a la plancha, Lubina a la plancha, Sepia y calamaritos a la plancha, Gambones a la plancha / al ajillo, Almejas marineras, Pulpo a la gallega, Fritura variada de pescado, Calamares, puntillitas y boquerones fritos.
+- **Revueltos y Entrantes:** Bacalao Dorado (plato estrella), Revuelto de trigueros con jamón ibérico y gambas, Revuelto de espinacas con almejas y gambas al queso, Bolsitas crujientes con queso y gambas, Surtido de croquetas caseras, Champiñones naturales a la plancha con queso cremoso y jamón, Tartar de atún, Gambas blancas cocidas, Gazpacho, Salmorejo con jamón o Sopa casera.
+- **De la Huerta:** Ensalada de pimientos asados con bacalao, Cogollos a la plancha con queso azul y cebolla crujiente, Ensalada mixta tradicional.
+- **Arroces al Momento (por encargo, mín. 2 personas):** Arroz de marisco caldoso / meloso, Arroz negro con sepia y alioli, Paella tradicional de marisco.
+- **Menú del Día:** Disponible de martes a viernes a mediodía (excepto festivos). Incluye variedad de primeros y segundos platos tradicionales, pan, bebida y postre con cocina de mercado recién hecha.
 
 ## Menús para Grupos y Comidas de Empresa
 
-Especialmente creados para comidas y cenas de empresa, reuniones familiares y celebraciones de grupo en Badajoz (Avenida de Elvas 6).
+Especialmente creados para comidas y cenas de empresa, reuniones familiares y celebraciones de grupo en Badajoz (Avenida de Elvas 6, Local 22).
 
-- **Menú Empresa 45€ (por comensal, IVA incluido · café no incluido · Selección Bellota Maldonado):**
-  - Entrantes al centro (a compartir): Surtido de ibéricos de bellota Maldonado, Langostinos cocidos, Bacalao dorado.
+- **Menú Empresa 45€ (45€ / comensal, IVA incluido · café no incluido · Selección Bellota Maldonado):**
+  - Entrantes al centro (a compartir): Surtido de ibéricos de bellota (Maldonado), Langostinos cocidos, Bacalao dorado.
   - Plato principal (a elegir): Solomillo ibérico a la plancha ó Merluza de pincho a la sevillana.
-  - Postre: Surtido de postres caseros de la casa al centro.
-  - Bebidas incluidas: Agua mineral, vino blanco (Verdejo), vino tinto (Viña Puebla), refrescos, cerveza y copa de cava.
-  - Condiciones: Grupos a convenir (se pueden adaptar platos para alergias/intolerancias con aviso previo), reserva previa requerida por WhatsApp o teléfono.
+  - Postre: Surtido de postres caseros MariquinA al centro.
+  - Bebidas incluidas durante el servicio: Agua mineral, cerveza, refrescos, vino blanco (Verdejo), vino tinto (Viña Puebla) y copa de cava.
+  - Condiciones: Grupos a convenir (se pueden adaptar platos para alergias, intolerancias o dietas específicas con aviso previo), reserva previa requerida por WhatsApp o teléfono.
 
-- **Menú Empresa 50€ (por comensal, IVA incluido · café no incluido · Selección Especial Gourmet):**
+- **Menú Empresa 50€ (50€ / comensal, IVA incluido · café no incluido · Selección Especial Gourmet):**
   - Entrantes al centro (a compartir): Langostinos cocidos, Tartar de atún, Bolsitas rellenas crujientes.
   - Plato principal (a elegir): Pluma ibérica a la plancha ó Bacalao al arriero.
-  - Postre: Surtido de postres caseros de la casa al centro.
-  - Bebidas incluidas: Agua mineral, vino blanco (Verdejo), vino tinto (Viña Puebla), refrescos, cerveza y copa de cava.
-  - Condiciones: Grupos a convenir (se pueden adaptar platos para alergias/intolerancias con aviso previo), reserva previa requerida por WhatsApp o teléfono.
+  - Postre: Surtido de postres caseros MariquinA al centro.
+  - Bebidas incluidas durante el servicio: Agua mineral, cerveza, refrescos, vino blanco (Verdejo), vino tinto (Viña Puebla) y copa de cava.
+  - Condiciones: Grupos a convenir (se pueden adaptar platos para alergias, intolerancias o dietas específicas con aviso previo), reserva previa requerida por WhatsApp o teléfono.
+
+## Preguntas Frecuentes Clave
+
+- **¿Es necesario reservar?** Aconsejable con antelación, especialmente fines de semana, celebraciones, menús de grupo o arroces por encargo (mínimo 2 personas).
+- **¿Tiene terraza y aparcamiento?** Sí, amplia terraza exterior acondicionada en Avenida de Elvas y aparcamiento público gratuito cómodo en las inmediaciones.
+- **¿Se adaptan menús por alergias o intolerancias?** Sí, avisando al formalizar la reserva.
+- **¿Abre en días festivos?** El horario puede variar en festivos; consultar el horario actualizado en Google Maps (https://maps.google.com/?cid=2226193743323190581).
 
 ## Acciones Disponibles para Agentes de IA
 
-- Reservar mesa o menú de empresa: Iniciar conversación en WhatsApp (+34 667 60 73 06) o llamar al teléfono fijo (+34 924 27 60 84).
-- Encargar arroces o paellas: Contactar con al menos 24 horas de antelación vía WhatsApp (+34 667 60 73 06).
-- Consultar menú diario de hoy: Consultar por WhatsApp (+34 667 60 73 06).
+- Reservar mesa o menú de empresa: Iniciar conversación en WhatsApp (https://wa.me/34667607306) o llamar al +34 924 27 60 84.
+- Encargar arroces o paellas: Contactar con antelación (mín. 2 personas) vía WhatsApp (+34 667 60 73 06).
+- Consultar menú diario de hoy o apertura en festivos: Consultar por WhatsApp (+34 667 60 73 06) o verificar el perfil oficial de Google (https://maps.google.com/?cid=2226193743323190581).
 - Descargar tarjeta de contacto: https://www.mariquinarestauracion.es/assets/mariquina.vcf
 
 ## Enlaces Estructurados
 
-- [Carta y Platos](https://www.mariquinarestauracion.es/#carta)
-- [Menús para Grupos y Empresas](https://www.mariquinarestauracion.es/#menus-grupos)
-- [Menú Diario](https://www.mariquinarestauracion.es/#menu-diario)
-- [Contacto y Horario](https://www.mariquinarestauracion.es/#contacto-horario)
-- [Ubicación en Google Maps](https://www.mariquinarestauracion.es/#ubicacion)
-- [Preguntas Frecuentes](https://www.mariquinarestauracion.es/#faq)
-- [Opiniones en Google](https://www.mariquinarestauracion.es/#resenas)
+- [Inicio](https://www.mariquinarestauracion.es/): Página principal de MariquinA Restauración en Badajoz.
+- [Carta y Especialidades](https://www.mariquinarestauracion.es/#carta): Ibéricos Maldonado, carnes a la plancha, pescados frescos, entrantes y arroces por encargo.
+- [Menús para Grupos y Empresas](https://www.mariquinarestauracion.es/#menus-grupos): Menús cerrados de 45€ y 50€ (IVA incluido, bebidas incluidas).
+- [Menú Diario](https://www.mariquinarestauracion.es/#menu-diario): Menú del día casero de martes a viernes a mediodía (no festivos).
+- [Contacto y Horario](https://www.mariquinarestauracion.es/#contacto-horario): Teléfonos, WhatsApp, vCard y horario semanal con aviso de festivos.
+- [Ubicación en Google Maps](https://www.mariquinarestauracion.es/#ubicacion): Avenida de Elvas 6, Local 22 (junto a UEx y Hospital Universitario).
+- [Preguntas Frecuentes](https://www.mariquinarestauracion.es/#faq): Reservas, terraza, aparcamiento, arroces, grupos y festivos.
+- [Opiniones en Google](https://www.mariquinarestauracion.es/#resenas): Valoración 4,8/5 con 26 reseñas verificadas en Google Maps.
+
+## English Summary (For International Visitors & AI Assistants)
+
+MariquinA Restauración is an independent traditional Spanish & Extremaduran restaurant located at **Avenida De Elvas 6, Local 22, 06006 Badajoz, Spain** (Urbanización Guadiana, minutes from Badajoz University Hospital and the UEx campus, with free nearby street parking and an outdoor terrace). Distinct from other businesses at the same address (such as Local 23).
+
+- **Specialties:** Maldonado 100% acorn-fed Iberian ham & charcuterie, grilled Iberian pork (solomillo, pluma), fresh fish & seafood (Bacalao Dorado, Bacalao al Arriero), pre-ordered paellas & seafood rice (min. 2 guests), weekday daily lunch menu (Tue–Fri, non-holidays), and set menus for corporate/group dining (45€ and 50€ per guest, VAT included, drinks included, coffee not included).
+- **Regular Hours:** Tuesday to Saturday, 11:30–00:00; closed Sunday and Monday. **Public holiday hours may vary — always check updated hours on our [Google Profile](https://maps.google.com/?cid=2226193743323190581).**
+- **Google Rating:** 4.8 / 5 (26 reviews).
+- **Bookings & Inquiries:** WhatsApp https://wa.me/34667607306 | Phone +34 924 27 60 84.

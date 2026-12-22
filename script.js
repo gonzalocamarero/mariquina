@@ -174,6 +174,9 @@ const TRANSLATIONS = {
     monday_hours: "Cerrado por descanso",
     schedule_footer:
       "De martes a sábado horario continuo de 11:30 a 0:00. Domingo y lunes cerrado.",
+    schedule_holiday_prefix:
+      "El horario puede variar en días festivos. Comprueba el horario actualizado en nuestro",
+    schedule_holiday_link: "perfil de Google",
     
     // Ubicación
     loc_eyebrow: "Dónde Estamos",
@@ -209,11 +212,14 @@ const TRANSLATIONS = {
     faq_q7: "¿Dispone MariquinA de menús especiales para comidas de empresa o grupos?",
     faq_a7:
       "Sí, disponemos de dos menús especiales para grupos y empresas en Badajoz (45€ y 50€ por comensal, IVA incluido). Incluyen entrantes al centro para compartir (como ibéricos Maldonado, langostinos cocidos o tartar de atún), plato principal a elegir entre carnes ibéricas y pescados, postres caseros y bodega con bebidas incluidas (vino Verdejo, Viña Puebla, cerveza, refrescos y cava). El café no está incluido y el tamaño del grupo es a convenir con reserva previa.",
+    faq_q8: "¿Cuál es el horario de apertura y qué ocurre en días festivos?",
+    faq_a8:
+      "Nuestro horario habitual es de martes a sábado de 11:30 a 0:00 (domingos y lunes cerrado por descanso). El horario puede variar en días festivos, por lo que recomendamos comprobar siempre el horario actualizado en nuestro perfil oficial de Google o consultarnos por WhatsApp.",
 
     // Reseñas & Footer
     rev_eyebrow: "Opiniones de Clientes",
     rev_title_prefix: "Lo que dicen de",
-    rev_caption: "Reseñas en Google Maps",
+    rev_caption: "26 reseñas en Google Maps",
     rev_google_btn: "Ver en Google",
     rev_leave_btn: "Escribir reseña",
     footer_tagline: "Restaurante de comida tradicional en Badajoz.",
@@ -389,6 +395,9 @@ const TRANSLATIONS = {
     monday_hours: "Closed (Weekly rest)",
     schedule_footer:
       "Tuesday to Saturday open all day from 11:30 to midnight (0:00). Closed Sunday and Monday.",
+    schedule_holiday_prefix:
+      "Opening hours may vary on public holidays. Please check the updated schedule on our",
+    schedule_holiday_link: "Google profile",
     
     // Location
     loc_eyebrow: "Find Us",
@@ -424,11 +433,14 @@ const TRANSLATIONS = {
     faq_q7: "Does MariquinA offer set menus for company gatherings or groups?",
     faq_a7:
       "Yes, we offer two set menus for company dinners and celebrations in Badajoz (45€ and 50€ per guest, VAT included). They include shared starters (such as Maldonado Iberian charcuterie, king prawns or tuna tartare), choice of main course between Iberian meats and fresh fish, homemade desserts and drinks included (Verdejo wine, Viña Puebla, beer, soft drinks and cava). Coffee is not included, and group sizes are flexible upon prior booking.",
+    faq_q8: "What are your opening hours and holiday schedule?",
+    faq_a8:
+      "Our regular hours are Tuesday to Saturday from 11:30 to midnight (0:00), closed Sunday and Monday. Opening hours may vary on public holidays, so we recommend checking our updated schedule on our official Google profile or asking us via WhatsApp.",
 
     // Reviews & Footer
     rev_eyebrow: "Customer Reviews",
     rev_title_prefix: "What guests say about",
-    rev_caption: "Google Maps Reviews",
+    rev_caption: "26 Google Maps Reviews",
     rev_google_btn: "View on Google",
     rev_leave_btn: "Write a review",
     footer_tagline: "Traditional cuisine restaurant in Badajoz, Spain.",

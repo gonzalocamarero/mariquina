@@ -725,6 +725,42 @@ a {
   color: var(--text-secondary);
 }
 
+.schedule-holiday-note {
+  margin-top: 0.85rem;
+  padding: 0.75rem 0.9rem;
+  background-color: #FAF7F2;
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--earth-accent);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.schedule-holiday-note .icon-sm {
+  color: var(--earth-accent);
+  flex-shrink: 0;
+  margin-top: 0.12rem;
+}
+
+.schedule-holiday-text {
+  margin: 0;
+}
+
+.schedule-google-link {
+  color: var(--olive-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.schedule-google-link:hover {
+  color: var(--earth-accent);
+}
+
 /* ==========================================================================
    Ubicación y Mapa
    ========================================================================== */
