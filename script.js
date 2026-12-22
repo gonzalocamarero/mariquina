@@ -101,9 +101,9 @@ const TRANSLATIONS = {
 
     // Menú Diario
     menu_daily_tag: "Martes a Viernes (Mediodía)",
-    menu_daily_title: "Menú Diario Casero",
+    menu_daily_title: "Menú Diario Casero · 15€",
     menu_daily_desc:
-      "De martes a viernes a mediodía (excepto festivos) disponemos de nuestro menú del día con variedad de primeros y segundos platos tradicionales, pan, bebida y postre. Cocina de mercado recién hecha.",
+      "De martes a viernes a mediodía (excepto festivos) disponemos de nuestro menú del día por 15€ con variedad de primeros y segundos platos tradicionales, pan, bebida y postre. Cocina de mercado recién hecha.",
     btn_ask_menu: "Consultar menú de hoy",
 
     // Menús para Grupos y Empresas
@@ -204,7 +204,7 @@ const TRANSLATIONS = {
     faq_q3: "¿Cómo funciona el servicio de arroces y paellas por encargo?",
     faq_a3: "Elaboramos arroz de marisco (caldoso o meloso), arroz negro con sepia y paella de marisco con producto fresco y cocinado al momento. Se preparan exclusivamente por encargo para un mínimo de 2 personas con reserva previa.",
     faq_q4: "¿Tenéis menú del día entre semana?",
-    faq_a4: "Sí, de martes a viernes a mediodía (no festivos) ofrecemos nuestro menú diario casero con primeros y segundos a elegir, pan, bebida y postre, elaborado con producto de mercado.",
+    faq_a4: "Sí, de martes a viernes a mediodía (no festivos) ofrecemos nuestro menú diario casero por 15€ con primeros y segundos a elegir, pan, bebida y postre, elaborado con producto de mercado.",
     faq_q5: "¿Es fácil aparcar cerca de MariquinA en Badajoz?",
     faq_a5: "Sí, la zona de la Avenida de Elvas 6 cuenta con amplias avenidas y zonas de aparcamiento público cómodo y gratuito en las inmediaciones del restaurante.",
     faq_q6: "¿Dónde está ubicado exactamente el restaurante?",
@@ -325,9 +325,9 @@ const TRANSLATIONS = {
 
     // Menu Diário
     menu_daily_tag: "Terça a Sexta (Almoço)",
-    menu_daily_title: "Menu Diário Caseiro",
+    menu_daily_title: "Menu Diário Caseiro · 15€",
     menu_daily_desc:
-      "De terça a sexta-feira ao almoço (exceto feriados) dispomos do nosso menu do dia com variedade de primeiros e segundos pratos tradicionais, pão, bebida e sobremesa. Cozinha de mercado feita na hora.",
+      "De terça a sexta-feira ao almoço (exceto feriados) dispomos do nosso menu do dia por 15€ com variedade de primeiros e segundos pratos tradicionais, pão, bebida e sobremesa. Cozinha de mercado feita na hora.",
     btn_ask_menu: "Consultar menu de hoje",
 
     // Menus para Grupos e Empresas
@@ -428,7 +428,7 @@ const TRANSLATIONS = {
     faq_q3: "Como funciona o serviço de arrozes e paellas por encomenda?",
     faq_a3: "Preparamos arroz de marisco (caldoso ou malandrinho), arroz negro com choco e paella de marisco com produto fresco e feitos no momento. São preparados apenas por encomenda para um mínimo de 2 pessoas.",
     faq_q4: "Têm menu do dia durante a semana?",
-    faq_a4: "Sim, de terça a sexta-feira ao almoço (exceto feriados) servimos o nosso menu diário caseiro com primeiros e segundos pratos à escolha, pão, bebida e sobremesa.",
+    faq_a4: "Sim, de terça a sexta-feira ao almoço (exceto feriados) servimos o nosso menu diário caseiro por 15€ com primeiros e segundos pratos à escolha, pão, bebida e sobremesa.",
     faq_q5: "É fácil estacionar perto do MariquinA em Badajoz?",
     faq_a5: "Sim, a zona da Avenida de Elvas 6 conta com amplas avenidas e estacionamento público gratuito muito cómodo nas imediações do restaurante.",
     faq_q6: "Onde fica exatamente o restaurante?",
@@ -549,9 +549,9 @@ const TRANSLATIONS = {
 
     // Daily Menu
     menu_daily_tag: "Tuesday to Friday (Lunch)",
-    menu_daily_title: "Daily Homemade Lunch Menu",
+    menu_daily_title: "Daily Homemade Lunch Menu · 15€",
     menu_daily_desc:
-      "From Tuesday to Friday at lunchtime (excluding public holidays) we offer our daily set menu featuring traditional starters and main courses, bread, drink and dessert. Fresh market cuisine.",
+      "From Tuesday to Friday at lunchtime (excluding public holidays) we offer our daily set menu for 15€ featuring traditional starters and main courses, bread, drink and dessert. Fresh market cuisine.",
     btn_ask_menu: "Check today's menu on WhatsApp",
 
     // Group & Corporate Menus
@@ -652,7 +652,7 @@ const TRANSLATIONS = {
     faq_q3: "How does the pre-order rice and paella service work?",
     faq_a3: "We prepare seafood rice, black cuttlefish rice, and seafood paella fresh from scratch. They are prepared exclusively upon advance order for a minimum of 2 people.",
     faq_q4: "Do you offer a daily lunch set menu on weekdays?",
-    faq_a4: "Yes, from Tuesday to Friday at lunch (non-holidays) we serve our homemade daily menu with a choice of starters and mains, bread, drink, and dessert.",
+    faq_a4: "Yes, from Tuesday to Friday at lunch (non-holidays) we serve our homemade daily menu for 15€ with a choice of starters and mains, bread, drink, and dessert.",
     faq_q5: "Is parking easily accessible near MariquinA in Badajoz?",
     faq_a5: "Yes, Avenida de Elvas has wide streets with plenty of free, easy street parking right around the restaurant.",
     faq_q6: "Where is the restaurant located in Badajoz?",

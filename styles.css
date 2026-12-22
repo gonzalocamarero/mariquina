@@ -1169,6 +1169,14 @@ a {
   max-width: 650px;
 }
 
+.daily-menu-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
 .daily-menu-tag {
   display: inline-block;
   font-size: 0.75rem;
@@ -1179,7 +1187,18 @@ a {
   color: #FFFFFF;
   padding: 0.25rem 0.65rem;
   border-radius: 999px;
-  margin-bottom: 0.5rem;
+}
+
+.daily-menu-price-pill {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  background-color: #FAF8F5;
+  color: var(--olive-dark);
+  padding: 0.12rem 0.75rem;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
 }
 
 .daily-menu-actions {

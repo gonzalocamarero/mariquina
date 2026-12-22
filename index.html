@@ -285,9 +285,29 @@
             "@type": "Menu",
             "@id": "https://www.mariquinarestauracion.es/#menu-diario",
             "name": "Menú Diario Casero",
-            "description": "Disponible de martes a viernes a mediodía (excepto festivos). Incluye variedad de primeros y segundos platos tradicionales, pan, bebida y postre con cocina de mercado recién hecha.",
+            "description": "Disponible de martes a viernes a mediodía (excepto festivos) por 15€. Incluye variedad de primeros y segundos platos tradicionales, pan, bebida y postre con cocina de mercado recién hecha.",
             "url": "https://www.mariquinarestauracion.es/#menu-diario",
-            "inLanguage": "es"
+            "inLanguage": "es",
+            "hasMenuSection": [
+              {
+                "@type": "MenuSection",
+                "name": "Menú del Día",
+                "hasMenuItem": [
+                  {
+                    "@type": "MenuItem",
+                    "name": "Menú Diario Casero",
+                    "description": "Primer plato y segundo plato tradicional a elegir, pan, bebida y postre. Disponible de martes a viernes a mediodía (excepto festivos).",
+                    "offers": {
+                      "@type": "Offer",
+                      "price": "15.00",
+                      "priceCurrency": "EUR",
+                      "availability": "https://schema.org/InStock",
+                      "url": "https://www.mariquinarestauracion.es/#menu-diario"
+                    }
+                  }
+                ]
+              }
+            ]
           }
         ],
         "paymentAccepted": ["Cash", "Credit Card"],
@@ -396,7 +416,7 @@
             "name": "¿Ofrece MariquinA menú del día entre semana?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí, ofrecemos menú diario de martes a viernes a mediodía (excepto días festivos), con platos caseros variados de cocina tradicional y producto de temporada."
+              "text": "Sí, ofrecemos menú diario casero por 15€ de martes a viernes a mediodía (excepto días festivos), con primeros y segundos platos tradicionales a elegir, pan, bebida y postre."
             }
           },
           {
@@ -818,10 +838,13 @@
         <!-- Banner Menú Diario -->
         <div class="daily-menu-banner" id="menu-diario">
           <div class="daily-menu-content">
-            <span class="daily-menu-tag" data-i18n="menu_daily_tag">Martes a Viernes (Mediodía)</span>
-            <h3 data-i18n="menu_daily_title">Menú Diario Casero</h3>
+            <div class="daily-menu-badges">
+              <span class="daily-menu-tag" data-i18n="menu_daily_tag">Martes a Viernes (Mediodía)</span>
+              <span class="daily-menu-price-pill">15€</span>
+            </div>
+            <h3 data-i18n="menu_daily_title">Menú Diario Casero · 15€</h3>
             <p data-i18n="menu_daily_desc">
-              De martes a viernes a mediodía (excepto festivos) disponemos de nuestro menú del día con variedad de primeros y segundos platos tradicionales, pan, bebida y postre. Cocina de mercado recién hecha.
+              De martes a viernes a mediodía (excepto festivos) disponemos de nuestro menú del día por 15€ con variedad de primeros y segundos platos tradicionales, pan, bebida y postre. Cocina de mercado recién hecha.
             </p>
           </div>
           <div class="daily-menu-actions">
@@ -1354,7 +1377,7 @@
               <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
             </summary>
             <div class="faq-answer">
-              <p data-i18n="faq_a4">Sí, de martes a viernes a mediodía (no festivos) ofrecemos nuestro menú diario casero con primeros y segundos a elegir, pan, bebida y postre, elaborado con producto de mercado.</p>
+              <p data-i18n="faq_a4">Sí, de martes a viernes a mediodía (no festivos) ofrecemos nuestro menú diario casero por 15€ con primeros y segundos a elegir, pan, bebida y postre, elaborado con producto de mercado.</p>
             </div>
           </details>
 
